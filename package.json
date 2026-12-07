@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@vdkit/oxlint-plugin-blueprints": "^1.0.0",
-    "oxlint": "^1.95.0"
+    "oxlint": "^1.96.0"
   },
   "type": "module",
   "packageManager": "pnpm@12.23.0"
